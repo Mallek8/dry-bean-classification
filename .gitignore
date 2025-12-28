@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Results and outputs - Tous les fichiers générés sont exclus
+results/**/*.png
+results/**/*.csv
+results/*.png
+results/*.csv
+!results/.gitkeep
+
+# Generated images in root directory (from data_exploration.py)
+boxplot_*.png
+class_distribution.png
+correlation_matrix.png
+pairplot.png
+
+# Data files (if too large)
+# Dry_Bean_Dataset.csv  # Uncomment if dataset is too large for GitHub
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
